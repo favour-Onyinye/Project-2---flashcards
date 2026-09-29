@@ -1,16 +1,75 @@
-# React + Vite
+# Web Development Project 2 - *Ceramics Sculpture Flashcards*
+**Built with:** React, Vite, JavaScript, and CSS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Submitted by: **Favour Onyinyechi Anyalewechi**
 
-Currently, two official plugins are available:
+This web app: **Learning about the concept of ceramics and sculpting**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Time spent: **72 hours** hours spent in total
 
-## React Compiler
+## Required Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The following required functionality is completed:
 
-## Expanding the ESLint configuration
+- [x] The app displays the title of the card set.
+- [x] The app displays a short description of the card set.
+- [x] The app displays the total number of cards.
+- [x] The app displays a single card at a time.
+- [x] The card initially displays the question.
+- [x] Clicking the card flips it to display the answer.
+- [x] Clicking the card again returns to the question.
+- [x] Clicking the Next button displays a randomly selected card.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Stretch Features
+
+- [x] Flashcards include categories.
+- [x] Flashcards include difficulty levels.
+- [x] Cards have different visual styles based on difficulty.
+- [x] Cards use a 3D flip animation when switching between the question and answer.
+- [x] The flashcard layout is responsive for different screen sizes.
+
+## Video Walkthrough
+
+Here's a walkthrough of implemented required features:
+
+<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+
+<!-- Replace this with whatever GIF tool you used! -->
+GIF created with ...  
+<!-- Recommended tools:
+[Kap](https://getkap.co/) for macOS
+[ScreenToGif](https://www.screentogif.com/) for Windows
+[peek](https://github.com/phw/peek) for Linux. -->
+
+## Notes
+
+I struggled with understanding the concepts and how to put the components together.
+
+## What I Learned
+
+While building this project, I practiced:
+
+- Creating reusable React components
+- Passing data between components using props
+- Managing component state with `useState`
+- Handling user interactions with `onClick`
+- Working with arrays and objects in JavaScript
+- Selecting random items using `Math.random()`
+- Using conditional and dynamic CSS classes
+- Creating a CSS 3D card-flip animation
+
+## License
+
+    Copyright [yyyy] [name of copyright owner]
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
