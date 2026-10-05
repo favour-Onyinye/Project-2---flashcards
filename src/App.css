@@ -129,3 +129,18 @@ button:hover {
 .hard .difficulty {
   background-color: #ffcdd2;
 }
+
+.correct-feedback {
+  color: green;
+  font-weight: bold;
+}
+
+.incorrect-feedback {
+  color: red;
+  font-weight: bold;
+}
+
+.warning-feedback {
+  color: orange;
+  font-weight: bold;
+}

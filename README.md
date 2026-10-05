@@ -19,6 +19,13 @@ The following required functionality is completed:
 - [x] Clicking the card flips it to display the answer.
 - [x] Clicking the card again returns to the question.
 - [x] Clicking the Next button displays a randomly selected card.
+- [x] The user can submit a guess into an input box before seeing the flipside of a card
+- [x] Clicking submit with an incorrect answer gives visual feedback
+- [x] Clicking submit with a correct answer gives visual feedback
+- [x] The user can navigate forward through an ordered list of cards
+- [x] The user can navigate backward through an ordered list of cards
+- [x] Navigation buttons indicate when the beginning or end of the list has been reached
+
 
 ## Stretch Features
 
@@ -27,12 +34,20 @@ The following required functionality is completed:
 - [x] Cards have different visual styles based on difficulty.
 - [x] Cards use a 3D flip animation when switching between the question and answer.
 - [x] The flashcard layout is responsive for different screen sizes.
+- [x] Users can shuffle the cards
+- [x] User answers can be accepted despite capitalization/punctuation differences
+- [x] Current streak is displayed
+- [x] Longest streak is displayed
+- [x] Users can mark cards as mastered
+- [x] Mastered cards are removed from the active deck
 
 ## Video Walkthrough
 
 Here's a walkthrough of implemented required features:
 
 ![Video Walkthrough](public/Flashcards.gif)
+(public/Flashcard2.gif)
+
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  
 <!-- Recommended tools:
